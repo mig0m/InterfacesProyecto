@@ -67,6 +67,8 @@ main {
   grid-template-areas: "presentacion" "contenido";
   grid-template-columns: minmax(0, 1fr);
   gap: 26px;
+  max-width: 1400px;
+  margin: 0 auto;
 }
 
 .presentacion {
@@ -89,6 +91,8 @@ main {
   flex: 1 1 60%;
   min-width: 0;
   min-height: 270px;
+  aspect-ratio: 16 / 9;
+  max-height: 440px;
 }
 
 .contenido-inicio {
