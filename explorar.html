@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FoodieConnect, comunidad para compartir platos, descubrir recetas y conectar con amantes de la gastronomía.">
+  <title>Explorar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/identidad.css">
+  <link rel="stylesheet" href="css/estructura.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+
+<body>
+  <header class="cabecera">
+    <a href="index.html" class="logo" aria-label="FoodieConnect, inicio">FoodieConnect</a>
+    <form class="buscador" action="explorar.html" method="get">
+      <label class="solo-lectura" for="busqueda">Buscar en FoodieConnect</label>
+      <input id="busqueda" type="search" name="q" placeholder="Buscar recetas, usuarios o etiquetas">
+    </form>
+    <nav class="navegacion-principal" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="explorar.html" aria-current="page">Explorar</a>
+      <a href="mi-espacio.html">Mi espacio</a>
+    </nav>
+  </header>
+  <main class="pagina-contenido">
+    <section class="cabecera-pagina">
+      <p class="ceja">ENCUENTRA TU PRÓXIMA IDEA</p>
+      <h1>Explorar</h1>
+      <p>Descubre platos, recetas, ingredientes y experiencias gastronómicas de la comunidad.</p>
+    </section>
+    <section class="panel-explorar" aria-labelledby="titulo-descubrir">
+      <h2 id="titulo-descubrir">Descubre algo nuevo</h2>
+      <form class="formulario-busqueda" action="explorar.html" method="get">
+        <label for="buscar-plato">¿Qué te apetece encontrar?</label>
+        <div class="fila-formulario">
+          <input id="buscar-plato" name="q" type="search" placeholder="Ej. pasta, postres, comida vegana">
+          <button class="boton" type="submit">Buscar</button>
+        </div>
+      </form>
+      <div class="filtros">
+        <span class="filtro">Recetas</span>
+        <span class="filtro">Platos</span>
+        <span class="filtro">Ingredientes</span>
+        <span class="filtro">Restaurantes</span>
+      </div>
+    </section>
+    <section class="bloque-contenido">
+      <div class="encabezado-seccion">
+        <div>
+          <p class="ceja">IDEAS DE LA COMUNIDAD</p>
+          <h2>Publicaciones para descubrir</h2>
+        </div>
+      </div>
+      <div class="rejilla-publicaciones rejilla-explorar">
+        <article class="publicacion">
+          <div class="imagen-plato">
+            <img src="img/publicaciones/explorar1.webp" alt="Fotografía de una receta descubierta en la sección Explorar">
+          </div>
+          <h3>Recetas para inspirarte</h3>
+          <p>Encuentra nuevas ideas para cocinar.</p>
+        </article>
+        <article class="publicacion">
+          <div class="imagen-plato">
+            <img src="img/publicaciones/explorar2.webp" alt="Fotografía de un plato compartido por la comunidad">
+          </div>
+          <h3>Platos de la comunidad</h3>
+          <p>Conoce las creaciones de otros usuarios.</p>
+        </article>
+        <article class="publicacion">
+          <div class="imagen-plato">
+            <img src="img/publicaciones/explorar3.webp" alt="Fotografía gastronómica para descubrir nuevos ingredientes">
+          </div>
+          <h3>Nuevos sabores</h3>
+          <p>Descubre ingredientes y combinaciones.</p>
+        </article>
+      </div>
+    </section>
+    <section class="panel-explorar bloque-video" aria-labelledby="titulo-video">
+      <h2 id="titulo-video">FoodieConnect</h2>
+      <video controls preload="metadata" poster="img/portada/poster.webp">
+        <source src="video/foodieconnect.webm" type="video/webm">
+        <source src="video/foodieconnect.mp4" type="video/mp4">Tu navegador no puede reproducir este vídeo.
+      </video>
+    </section>
+    <section class="panel-reto" id="retos">
+      <p class="ceja">PARTICIPA</p>
+      <h2>Retos gastronómicos</h2>
+      <p>Consulta los desafíos de la comunidad y prepara una propuesta propia.</p>
+      <a class="boton" href="compartir.html">Compartir mi propuesta</a>
+    </section>
+  </main>
+  <footer class="pie">
+    <a href="index.html" class="logo">FoodieConnect</a>
+    <nav aria-label="Navegación del pie de página">
+      <a href="contacto.html">Contacto</a>
+      <a href="informacion.html">Información</a>
+      <a href="privacidad.html">Privacidad</a>
+    </nav>
+    <p>
+      <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px" src="https://jigsaw.w3.org/css-validator/images/vcss" alt="¡CSS Válido!" />
+      </a>
+    </p>
+  </footer>
+</body>
+</html>

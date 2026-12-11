@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  padding-top: 76px;
+  display: grid;
+  grid-template-areas: "cabecera" "principal" "pie";
+  grid-template-rows: auto 1fr auto;
+}
+
+.cabecera {
+  grid-area: cabecera;
+}
+
+main {
+  grid-area: principal;
+}
+
+.pie {
+  grid-area: pie;
+}
+
+.cabecera {
+  position: fixed;
+  z-index: 20;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 12px clamp(16px, 4vw, 48px);
+  border-bottom: 1px solid var(--color-gris);
+  background: var(--color-fondo);
+}
+
+.logo {
+  flex: 0 0 auto;
+}
+
+.buscador {
+  width: min(32%, 390px);
+}
+
+.buscador input {
+  width: 100%;
+}
+
+.navegacion-principal, .pie nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(12px, 2vw, 30px);
+}
+
+.pagina-inicio {
+  display: grid;
+  grid-template-areas: "presentacion" "contenido";
+  grid-template-columns: minmax(0, 1fr);
+  gap: 26px;
+}
+
+.presentacion {
+  grid-area: presentacion;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(24px, 4vw, 54px);
+  min-height: 330px;
+  padding: 30px clamp(18px, 4vw, 48px);
+  border-bottom: 1px solid var(--color-gris);
+}
+
+.texto-presentacion {
+  flex: 0 1 40%;
+  max-width: 520px;
+}
+
+.imagen-principal {
+  flex: 1 1 60%;
+  min-width: 0;
+  min-height: 270px;
+}
+
+.contenido-inicio {
+  grid-area: contenido;
+  display: grid;
+  grid-template-areas: "publicaciones reto";
+  grid-template-columns: minmax(0, 3fr) minmax(230px, 1fr);
+  align-items: start;
+  gap: 24px;
+  padding: 0 clamp(18px, 3vw, 36px) 36px;
+}
+
+.publicaciones {
+  grid-area: publicaciones;
+  min-width: 0;
+}
+
+.reto {
+  grid-area: reto;
+}
+
+.rejilla-publicaciones {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.publicacion {
+  min-width: 0;
+}
+
+.pie {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px clamp(18px, 4vw, 48px);
+  border-top: 1px solid var(--color-gris);
+}
+
+.pagina-contenido {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding: 42px clamp(18px, 4vw, 42px) 64px;
+}
+
+.cabecera-pagina {
+  max-width: 760px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.panel-explorar, .panel-reto, .bloque-contenido {
+  margin: 28px 0;
+}
+
+.rejilla-explorar {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.perfil-resumen {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+}
+
+.perfil-avatar {
+  flex: 0 0 120px;
+}
+
+.rejilla-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.formulario-publicacion {
+  width: min(720px, 100%);
+  margin: 0 auto;
+}
+
+.pagina-informativa .tarjeta {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  .cabecera {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .buscador {
+    order: 3;
+    width: 100%;
+  }
+
+  body {
+    padding-top: 116px;
+  }
+
+  .contenido-inicio {
+    grid-template-areas: "publicaciones" "reto";
+    grid-template-columns: 1fr;
+  }
+
+  .reto {
+    width: 100%;
+  }
+
+  .presentacion {
+    min-height: auto;
+  }
+
+  .imagen-principal {
+    min-height: 220px;
+  }
+}
+
+@media (max-width: 620px) {
+  .cabecera {
+    position: absolute;
+  }
+
+  .navegacion-principal {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  body {
+    padding-top: 150px;
+  }
+
+  .presentacion {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .texto-presentacion,
+  .imagen-principal {
+    width: 100%;
+  }
+
+  .rejilla-publicaciones,
+  .rejilla-explorar,
+  .rejilla-tarjetas {
+    grid-template-columns: 1fr;
+  }
+
+  .perfil-resumen {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pie {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pie nav {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+}

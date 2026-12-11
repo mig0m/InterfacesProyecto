@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FoodieConnect, comunidad para compartir platos, descubrir recetas y conectar con amantes de la gastronomía.">
+  <title>Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/identidad.css">
+  <link rel="stylesheet" href="css/estructura.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+
+<body>
+  <header class="cabecera">
+    <a href="index.html" class="logo" aria-label="FoodieConnect, inicio">FoodieConnect</a>
+    <form class="buscador" action="explorar.html" method="get">
+      <label class="solo-lectura" for="busqueda">Buscar en FoodieConnect</label>
+      <input id="busqueda" type="search" name="q" placeholder="Buscar recetas, usuarios o etiquetas">
+    </form>
+    <nav class="navegacion-principal" aria-label="Navegación principal">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="explorar.html">Explorar</a>
+      <a href="mi-espacio.html">Mi espacio</a>
+    </nav>
+  </header>
+  <main class="pagina-inicio">
+    <section class="presentacion" aria-labelledby="titulo-principal">
+      <div class="texto-presentacion">
+        <p class="ceja">UNA COMUNIDAD CON MUCHO SABOR</p>
+        <h1 id="titulo-principal">Comparte tus sabores favoritos</h1>
+        <p>Únete a FoodieConnect, la comunidad para compartir tus platos, descubrir recetas y conectar con amantes de la buena comida.</p>
+        <a href="compartir.html" class="boton">Compartir mi plato</a>
+      </div>
+      <div class="imagen-principal marco-imagen">
+        <img src="img/portada/portada-foodieconnect-800.webp"
+          srcset="img/portada/portada-foodieconnect-400.webp 400w, img/portada/portada-foodieconnect-800.webp 800w"
+          sizes="(max-width: 620px) 100vw, 60vw" alt="Portada familia">
+      </div>
+    </section>
+
+    <section class="contenido-inicio" aria-label="Actividad de la comunidad">
+      <section class="publicaciones" aria-labelledby="titulo-publicaciones">
+        <div class="encabezado-seccion">
+          <div>
+            <p class="ceja">INSPÍRATE</p>
+            <h2 id="titulo-publicaciones">De nuestra comunidad</h2>
+          </div>
+          <a class="enlace-secundario" href="explorar.html">Ver más publicaciones</a>
+        </div>
+        <div class="rejilla-publicaciones">
+          <article class="publicacion">
+            <header class="usuario">
+              <img class="avatar" src="img/usuarios/avatar1.webp" alt="Fotografía de perfil de Usuario123">
+              <h3>Usuario123</h3>
+              <span class="etiqueta-publicacion">Comida</span>
+            </header>
+            <div class="imagen-plato">
+              <img src="img/publicaciones/plato1.webp" alt="Fotografía de un plato compartido por la comunidad">
+            </div>
+            <p class="descripcion-publicacion">La hamburguesa perfecta existe: carne jugosa, huevo frito y patatas caseras.</p>
+            <a class="accion-publicacion" href="explorar.html">♡ Me gusta · Ver publicación</a>
+          </article>
+          <article class="publicacion">
+            <header class="usuario">
+              <img class="avatar" src="img/usuarios/avatar2.webp" alt="Fotografía de perfil de CocinaConAna">
+              <h3>CocinaConAna</h3>
+              <span class="etiqueta-publicacion">Comida</span>
+            </header>
+            <div class="imagen-plato">
+              <img src="img/publicaciones/plato2.webp" alt="Fotografía de una elaboración casera compartida por una usuaria">
+            </div>
+            <p class="descripcion-publicacion">Noche de pizzas caseras recién horneadas con masa crujiente y albahaca fresca.</p>
+            <a class="accion-publicacion" href="explorar.html">♡ Me gusta · Ver publicación</a>
+          </article>
+          <article class="publicacion">
+            <header class="usuario">
+              <img class="avatar" src="img/usuarios/avatar3.webp" alt="Fotografía de perfil de FoodLover">
+              <h3>FoodLover</h3>
+              <span class="etiqueta-publicacion">Receta</span>
+            </header>
+            <div class="imagen-plato">
+              <img src="img/publicaciones/plato3.webp" alt="Fotografía de un plato de receta publicado por la comunidad">
+            </div>
+            <p class="descripcion-publicacion">Descubriendo nuevas combinaciones.</p>
+            <a class="accion-publicacion" href="explorar.html">♡ Me gusta · Ver publicación</a>
+          </article>
+        </div>
+      </section>
+      <aside class="reto" aria-labelledby="titulo-reto">
+        <p class="ceja">DESCUBRE Y PARTICIPA</p>
+        <h2 id="titulo-reto">Reto gastronómico</h2>
+        <p>¿Te apetece descubrir nuevas propuestas? Explora los retos semanales y comparte tus ideas con la comunidad.
+        </p>
+        <a href="explorar.html#retos" class="boton boton-secundario">Ver retos en Explorar</a>
+      </aside>
+    </section>
+  </main>
+  <footer class="pie">
+    <a href="index.html" class="logo">FoodieConnect</a>
+    <nav aria-label="Navegación del pie de página">
+      <a href="contacto.html">Contacto</a>
+      <a href="informacion.html">Información</a>
+      <a href="privacidad.html">Privacidad</a>
+    </nav>
+    <p>
+      <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px" src="https://jigsaw.w3.org/css-validator/images/vcss" alt="¡CSS Válido!" />
+      </a>
+    </p>
+  </footer>
+</body>
+
+</html>

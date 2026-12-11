@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FoodieConnect, comunidad para compartir platos, descubrir recetas y conectar con amantes de la gastronomía.">
+  <title>Mi espacio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/identidad.css">
+  <link rel="stylesheet" href="css/estructura.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+
+<body>
+  <header class="cabecera">
+    <a href="index.html" class="logo" aria-label="FoodieConnect, inicio">FoodieConnect</a>
+    <form class="buscador" action="explorar.html" method="get">
+      <label class="solo-lectura" for="busqueda">Buscar en FoodieConnect</label>
+      <input id="busqueda" type="search" name="q" placeholder="Buscar recetas, usuarios o etiquetas">
+    </form>
+    <nav class="navegacion-principal" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="explorar.html">Explorar</a>
+      <a href="mi-espacio.html" aria-current="page">Mi espacio</a>
+    </nav>
+  </header>
+  <main class="pagina-contenido">
+    <section class="cabecera-pagina">
+      <p class="ceja">TU RINCÓN GASTRONÓMICO</p>
+      <h1>Mi espacio</h1>
+    </section>
+    <section class="perfil-resumen">
+      <div class="perfil-avatar">
+        <img src="img/usuarios/perfil.webp" alt="Fotografía de perfil del usuario">
+      </div>
+      <div>
+        <h2>Mi perfil</h2>
+        <p>Presenta tus gustos culinarios y comparte tus experiencias con la comunidad.</p>
+        <a class="enlace-secundario" href="contacto.html">Editar información</a>
+      </div>
+    </section>
+    <section class="bloque-contenido">
+      <h2>Mi actividad</h2>
+      <div class="rejilla-tarjetas">
+        <article class="tarjeta">
+          <h3>Mis publicaciones</h3>
+          <a href="compartir.html" class="enlace-secundario">Crear publicación</a>
+        </article>
+        <article class="tarjeta">
+          <h3>Guardados</h3>
+          <a href="explorar.html" class="enlace-secundario">Descubrir recetas</a>
+        </article>
+        <article class="tarjeta">
+          <h3>Mis experiencias</h3>
+          <p>Recuerda los platos que has probado y preparado.</p>
+          <a href="explorar.html" class="enlace-secundario">Explorar comunidad</a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <a href="index.html" class="logo">FoodieConnect</a>
+    <nav aria-label="Navegación del pie de página">
+      <a href="contacto.html">Contacto</a>
+      <a href="informacion.html">Información</a>
+      <a href="privacidad.html">Privacidad</a>
+    </nav>
+    <p>
+      <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px" src="https://jigsaw.w3.org/css-validator/images/vcss" alt="¡CSS Válido!" />
+      </a>
+    </p>
+  </footer>
+</body>
+</html>

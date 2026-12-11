@@ -1,0 +1,20 @@
+:root {
+  --color-fondo: #FFF7ED;
+  --color-gris: #4F4F4F;
+  --color-verde: #2D3229;
+  --color-marron: #352E2A;
+  --color-granate: #A22040;
+  --color-reserva-imagen: #E5DDD3;
+  --fuente-titulos: 'DM Serif Display', Georgia, serif;
+  --fuente-textos: 'Golos Text', Arial, sans-serif;
+}
+
+body {
+  background: var(--color-fondo);
+  color: var(--color-marron);
+  font-family: var(--fuente-textos);
+}
+
+h1, h2, h3, .logo {
+  font-family: var(--fuente-titulos);
+}

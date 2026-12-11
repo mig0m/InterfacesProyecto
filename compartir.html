@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FoodieConnect, comunidad para compartir platos, descubrir recetas y conectar con amantes de la gastronomía.">
+  <title>Compartir mi plato</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/identidad.css">
+  <link rel="stylesheet" href="css/estructura.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+
+<body>
+  <header class="cabecera">
+    <a href="index.html" class="logo" aria-label="FoodieConnect, inicio">FoodieConnect</a>
+    <form class="buscador" action="explorar.html" method="get">
+      <label class="solo-lectura" for="busqueda">Buscar en FoodieConnect</label>
+      <input id="busqueda" type="search" name="q" placeholder="Buscar recetas, usuarios o etiquetas">
+    </form>
+    <nav class="navegacion-principal" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="explorar.html">Explorar</a>
+      <a href="mi-espacio.html">Mi espacio</a>
+    </nav>
+  </header>
+  <main class="pagina-contenido pagina-formulario">
+    <section class="cabecera-pagina">
+      <p class="ceja">TU SABOR TAMBIÉN CUENTA</p>
+      <h1>Compartir mi plato</h1>
+      <p>Prepara una publicación para compartir tu experiencia gastronómica.</p>
+    </section>
+    <form class="formulario-publicacion" action="#" method="get">
+      <fieldset>
+        <legend>Información del plato</legend>
+        <label for="nombre-plato">Nombre del plato</label>
+        <input id="nombre-plato" name="plato" type="text" placeholder="Ej. Tarta de queso">
+        <label for="descripcion-plato">Cuéntanos algo sobre tu plato</label>
+        <textarea id="descripcion-plato" name="descripcion" rows="5" placeholder="Ingredientes, preparación o dónde lo has probado..."></textarea>
+        <label for="categoria">Categoría</label>
+        <select id="categoria" name="categoria">
+          <option value="">Selecciona una categoría</option>
+          <option>Desayuno</option>
+          <option>Comida</option>
+          <option>Cena</option>
+          <option>Postre</option>
+          <option>Receta</option>
+        </select>
+        <label for="imagen-plato">Fotografía del plato</label>
+        <input id="imagen-plato" name="imagen" type="file" accept="image/*">
+        <button class="boton" type="button">Publicar</button>
+      </fieldset>
+    </form>
+  </main>
+  <footer class="pie">
+    <a href="index.html" class="logo">FoodieConnect</a>
+    <nav aria-label="Navegación del pie de página">
+      <a href="contacto.html">Contacto</a>
+      <a href="informacion.html">Información</a>
+      <a href="privacidad.html">Privacidad</a>
+    </nav>
+    <p>
+      <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px" src="https://jigsaw.w3.org/css-validator/images/vcss" alt="¡CSS Válido!" />
+      </a>
+    </p>
+  </footer>
+</body>
+</html>
