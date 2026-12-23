@@ -21,7 +21,11 @@
       <label class="solo-lectura" for="busqueda">Buscar en FoodieConnect</label>
       <input id="busqueda" type="search" name="q" placeholder="Buscar recetas, usuarios o etiquetas">
     </form>
-    <nav class="navegacion-principal" aria-label="Navegación principal">
+    <button class="boton-menu" type="button" aria-label="Abrir menú de navegación"
+      aria-controls="menu-principal" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="navegacion-principal" id="menu-principal" aria-label="Navegación principal">
       <a href="index.html">Inicio</a>
       <a href="explorar.html">Explorar</a>
       <a href="mi-espacio.html">Mi espacio</a>
@@ -33,27 +37,59 @@
       <h1>Compartir mi plato</h1>
       <p>Prepara una publicación para compartir tu experiencia gastronómica.</p>
     </section>
-    <form class="formulario-publicacion" action="#" method="get">
+    <form class="formulario-publicacion" id="formulario-publicacion" action="#" method="post" novalidate>
       <fieldset>
         <legend>Información del plato</legend>
+
         <label for="nombre-plato">Nombre del plato</label>
-        <input id="nombre-plato" name="plato" type="text" placeholder="Ej. Tarta de queso">
+        <input id="nombre-plato" name="plato" type="text"
+          placeholder="Ej. Tarta de queso" required minlength="3"
+          aria-describedby="nombre-plato-error">
+        <small class="mensaje-error" id="nombre-plato-error" aria-live="polite"></small>
+
         <label for="descripcion-plato">Cuéntanos algo sobre tu plato</label>
-        <textarea id="descripcion-plato" name="descripcion" rows="5" placeholder="Ingredientes, preparación o dónde lo has probado..."></textarea>
+        <textarea id="descripcion-plato" name="descripcion" rows="5"
+          placeholder="Ingredientes, preparación o dónde lo has probado..."
+          required minlength="10" aria-describedby="descripcion-plato-error"></textarea>
+        <small class="mensaje-error" id="descripcion-plato-error" aria-live="polite"></small>
+
         <label for="categoria">Categoría</label>
-        <select id="categoria" name="categoria">
+        <select id="categoria" name="categoria" required aria-describedby="categoria-error">
           <option value="">Selecciona una categoría</option>
-          <option>Desayuno</option>
-          <option>Comida</option>
-          <option>Cena</option>
-          <option>Postre</option>
-          <option>Receta</option>
+          <option value="Desayuno">Desayuno</option>
+          <option value="Comida">Comida</option>
+          <option value="Cena">Cena</option>
+          <option value="Postre">Postre</option>
+          <option value="Receta">Receta</option>
         </select>
+        <small class="mensaje-error" id="categoria-error" aria-live="polite"></small>
+
         <label for="imagen-plato">Fotografía del plato</label>
-        <input id="imagen-plato" name="imagen" type="file" accept="image/*">
-        <button class="boton" type="button">Publicar</button>
+        <input id="imagen-plato" name="imagen" type="file" accept="image/*"
+          required aria-describedby="imagen-plato-error">
+        <small class="mensaje-error" id="imagen-plato-error" aria-live="polite"></small>
+
+        <div class="acciones-formulario">
+          <button class="boton boton-secundario" id="vista-previa" type="button">Vista previa</button>
+          <button class="boton" type="submit">Publicar</button>
+        </div>
+        <p class="nota-formulario" id="resultado-formulario" role="status" aria-live="polite"></p>
       </fieldset>
     </form>
+
+    <dialog class="modal-publicacion" id="modal-publicacion" aria-labelledby="titulo-modal">
+      <div class="contenido-modal">
+        <h2 id="titulo-modal">Vista previa de tu plato</h2>
+        <p class="ceja">ASÍ SE VERÁ TU PUBLICACIÓN</p>
+        <h3 id="vista-nombre">Nombre del plato</h3>
+        <p id="vista-descripcion"></p>
+        <p><strong>Categoría:</strong> <span id="vista-categoria"></span></p>
+        <p id="vista-imagen-nombre" class="nota-formulario"></p>
+        <div class="acciones-formulario">
+          <button class="boton" id="cerrar-modal" type="button">Volver a editar</button>
+        </div>
+      </div>
+    </dialog>
   </main>
   <footer class="pie">
     <a href="index.html" class="logo">FoodieConnect</a>
@@ -68,5 +104,6 @@
       </a>
     </p>
   </footer>
+  <script src="js/app.js" defer></script>
 </body>
 </html>

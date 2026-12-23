@@ -21,7 +21,11 @@
       <label class="solo-lectura" for="busqueda">Buscar en FoodieConnect</label>
       <input id="busqueda" type="search" name="q" placeholder="Buscar recetas, usuarios o etiquetas">
     </form>
-    <nav class="navegacion-principal" aria-label="Navegación principal">
+    <button class="boton-menu" type="button" aria-label="Abrir menú de navegación"
+      aria-controls="menu-principal" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="navegacion-principal" id="menu-principal" aria-label="Navegación principal">
       <a href="index.html" aria-current="page">Inicio</a>
       <a href="explorar.html">Explorar</a>
       <a href="mi-espacio.html">Mi espacio</a>
@@ -112,6 +116,7 @@
       </a>
     </p>
   </footer>
+  <script src="js/app.js" defer></script>
 </body>
 
 </html>
